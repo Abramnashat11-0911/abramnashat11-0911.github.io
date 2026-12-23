@@ -11,21 +11,22 @@ const ccv = id => `https://www-ccv.adobe.io/v1/player/ccv/${id}/embed?api_key=be
 const PROJECTS = [
   {
     id: "showreel-2026",
+    aspect: "vertical",
     accent: "#D9FF00",
     categories: ["commercial", "medical"],
-    cover: "assets/behance/showreel-cover.png",
+    cover: "assets/behance/showreel-cover.jpg",
     behance: "https://www.behance.net/gallery/260274007/2026-Commercial-Medical-Reels-Showreel-(10-Projects)",
     videos: [
-      { label: "Reel 01", url: ccv("3MTxMaE46fF") },
-      { label: "Reel 02", url: ccv("NdLCRr8wenn") },
-      { label: "Reel 03", url: ccv("FsdMZ6-MEYm") },
-      { label: "Reel 04", url: ccv("DfwInig9jYx") },
-      { label: "Reel 05", url: ccv("A55YQpNkSot") },
-      { label: "Reel 06", url: ccv("DPFmguseG-S") },
-      { label: "Reel 07", url: ccv("BPVmR3ugmep") },
-      { label: "Reel 08", url: ccv("N5_RuPMgFze") },
-      { label: "Reel 09", url: ccv("BxFuZXUyDoB") },
-      { label: "Reel 10", url: ccv("VW_EpFmg2Mb") }
+      { label: "01 · Jalupro", url: "assets/videos/reels/r01-jalupro.mp4" },
+      { label: "02 · IV Drip", url: "assets/videos/reels/r02-ivdrip.mp4" },
+      { label: "03 · Bloom Bio", url: "assets/videos/reels/r03-bloom-bio.mp4" },
+      { label: "04 · One Night", url: "assets/videos/reels/r04-bloom-night.mp4" },
+      { label: "05 · Knee Ortho", url: "assets/videos/reels/r05-tarabichi-knee.mp4" },
+      { label: "06 · Nerve RF", url: "assets/videos/reels/r06-tarabichi-rf.mp4" },
+      { label: "07 · Pt.1 Teaser", url: "assets/videos/reels/r07-upcellro-p1.mp4" },
+      { label: "08 · UPCELLRO", url: "assets/videos/reels/r08-upcellro-p2.mp4" },
+      { label: "09 · Beauty Trick", url: "assets/videos/reels/r09-beauty-trick.mp4" },
+      { label: "10 · Axion PPF", url: "assets/videos/reels/r10-axion-shield.mp4" }
     ],
     en: {
       title: "2026 Commercial & Medical Reels Archive",
@@ -46,13 +47,14 @@ const PROJECTS = [
   },
   {
     id: "rendez-vous",
+    aspect: "vertical",
     accent: "#E6C999",
     categories: ["medical"],
-    cover: "assets/behance/rendez-vous.png",
+    cover: "assets/behance/rendez-vous.jpg",
     behance: "https://www.behance.net/gallery/260276361/Rendez-Vous-Aesthetics-Skin-IV-Drip-Reels",
     videos: [
-      { label: "Jalupro Reel", url: ccv("CdQZfwtRiCZ") },
-      { label: "NAD+ IV Drip", url: ccv("7KHbg4h-7ga") }
+      { label: "Jalupro Reel", url: "assets/videos/reels/r01-jalupro.mp4" },
+      { label: "NAD+ IV Drip", url: "assets/videos/reels/r02-ivdrip.mp4" }
     ],
     en: {
       title: "Rendez-Vous Aesthetics — Skin & IV Drip",
@@ -73,13 +75,14 @@ const PROJECTS = [
   },
   {
     id: "tarabichi",
+    aspect: "vertical",
     accent: "#3B82F6",
     categories: ["medical"],
-    cover: "assets/behance/tarabichi.png",
+    cover: "assets/behance/tarabichi.jpg",
     behance: "https://www.behance.net/gallery/260277499/Tarabichi-Ortho-Bilingual-Medical-Motion-Reels",
     videos: [
-      { label: "Knee Types", url: ccv("5L8oGDfGfbp") },
-      { label: "Nerve Cooling vs RF", url: ccv("Ju-PN7KgadL") }
+      { label: "Knee Types", url: "assets/videos/reels/r05-tarabichi-knee.mp4" },
+      { label: "Nerve Cooling vs RF", url: "assets/videos/reels/r06-tarabichi-rf.mp4" }
     ],
     en: {
       title: "Dr. Mohammed El Fekky — Tarabichi Ortho",
@@ -100,12 +103,13 @@ const PROJECTS = [
   },
   {
     id: "beauty-trick",
+    aspect: "vertical",
     accent: "#FF8A5B",
     categories: ["medical", "commercial"],
-    cover: "assets/behance/beauty-trick.png",
+    cover: "assets/behance/beauty-trick.jpg",
     behance: "https://www.behance.net/gallery/260278719/Beauty-Trick-Medical-Center-Launch-Reel",
     videos: [
-      { label: "Launch Reel (0:42)", url: ccv("KEISiNC2y__") }
+      { label: "Launch Reel (0:42)", url: "assets/videos/reels/r09-beauty-trick.mp4" }
     ],
     en: {
       title: "Beauty Trick Medical Center — Launch Reel",
@@ -126,13 +130,14 @@ const PROJECTS = [
   },
   {
     id: "upcellro",
+    aspect: "vertical",
     accent: "#A855F7",
     categories: ["commercial", "medical"],
-    cover: "assets/behance/upcellro.png",
+    cover: "assets/behance/upcellro.jpg",
     behance: "https://www.behance.net/gallery/260278391/UPCELLRO-NAD-Two-Part-VFX-Skincare-Reels",
     videos: [
-      { label: "Part 01 — Teaser", url: ccv("T3IGkX2mpgd") },
-      { label: "Part 02 — VFX Reveal", url: ccv("4oE3dq6oF6t") }
+      { label: "Part 01 — Teaser", url: "assets/videos/reels/r07-upcellro-p1.mp4" },
+      { label: "Part 02 — VFX Reveal", url: "assets/videos/reels/r08-upcellro-p2.mp4" }
     ],
     en: {
       title: "UPCELLRO NAD+ — VFX Skincare Funnel",
@@ -153,12 +158,13 @@ const PROJECTS = [
   },
   {
     id: "axion-shield",
+    aspect: "vertical",
     accent: "#EF4444",
     categories: ["commercial"],
-    cover: "assets/behance/axion-shield.png",
+    cover: "assets/behance/axion-shield.jpg",
     behance: "https://www.behance.net/gallery/260279093/Axion-Shield-Golden-Warranty-PPF-Commercial",
     videos: [
-      { label: "PPF Ad (0:28)", url: ccv("FgLeuSddw9n") }
+      { label: "PPF Ad (0:28)", url: "assets/videos/reels/r10-axion-shield.mp4" }
     ],
     en: {
       title: "Axion Shield — Golden Warranty PPF Ad",
@@ -179,13 +185,14 @@ const PROJECTS = [
   },
   {
     id: "bloom-clinic",
+    aspect: "vertical",
     accent: "#22D3EE",
     categories: ["medical"],
-    cover: "assets/behance/bloom-clinic.png",
+    cover: "assets/behance/bloom-clinic.jpg",
     behance: "https://www.behance.net/gallery/260277009/Bloom-Medical-Clinic-Skincare-One-Night-Shot",
     videos: [
-      { label: "Reel 01 — Skincare", url: ccv("8q4GGZWMNXP") },
-      { label: "Reel 02 — One Night Shot", url: ccv("5_xYH3o_NeF") }
+      { label: "Reel 01 — Skincare", url: "assets/videos/reels/r03-bloom-bio.mp4" },
+      { label: "Reel 02 — One Night Shot", url: "assets/videos/reels/r04-bloom-night.mp4" }
     ],
     en: {
       title: "Bloom Clinic — Skincare & One Night Shot",
@@ -206,15 +213,12 @@ const PROJECTS = [
   },
   {
     id: "change-management",
+    aspect: "horizontal",
     accent: "#F5B841",
     categories: ["corporate"],
-    cover: "assets/behance/change-cover.png",
+    cover: "assets/behance/change-cover.jpg",
     behance: "https://www.behance.net/gallery/248513187/Change-Management-Series-Short-Form-Video-Editing",
-    videos: [
-      { label: "Episode 01", url: ccv("NCaY4q8vFHc") },
-      { label: "Episode 02", url: ccv("Hft6JyUIXoc") },
-      { label: "Episode 03", url: ccv("QZgsFjbEiGh") }
-    ],
+    videos: [],
     en: {
       title: "Change Management Series",
       cat: "CORPORATE · EGYPT / KSA",
@@ -234,13 +238,12 @@ const PROJECTS = [
   },
   {
     id: "six-sigma",
+    aspect: "horizontal",
     accent: "#D9FF00",
     categories: ["corporate"],
-    cover: "assets/behance/six-sigma-cover.png",
+    cover: "assets/behance/six-sigma-cover.jpg",
     behance: "https://www.behance.net/gallery/245246503/Six-Sigma-Course-Intro",
-    videos: [
-      { label: "Course Intro", url: ccv("6iPA-nhW23x") }
-    ],
+    videos: [],
     en: {
       title: "Six Sigma Course Intro",
       cat: "E-LEARNING · EGYPT",
@@ -260,14 +263,12 @@ const PROJECTS = [
   },
   {
     id: "knee-surgery",
+    aspect: "horizontal",
     accent: "#22D3EE",
     categories: ["medical"],
     cover: "assets/behance/knee-cover.jpg",
     behance: "https://www.behance.net/gallery/251199885/Social-Media-Campaign-for-Knee-Surgery-Specialist",
-    videos: [
-      { label: "Reel 01", url: ccv("47REeiIBJro") },
-      { label: "Reel 02", url: ccv("JhGP25gcfJf") }
-    ],
+    videos: [],
     en: {
       title: "Knee Surgery Specialist Campaign",
       cat: "MEDICAL · CAMPAIGN",
@@ -673,11 +674,13 @@ function renderProjects() {
     const c = p[currentLang];
     const countTxt = p.videos.length > 1
       ? (currentLang === "ar" ? `${p.videos.length} فيديوهات` : `${p.videos.length} VIDEOS`)
-      : (currentLang === "ar" ? "فيديو واحد" : "1 VIDEO");
+      : p.videos.length === 1
+        ? (currentLang === "ar" ? "فيديو واحد" : "1 VIDEO")
+        : "CASE STUDY";
     return `
       <button type="button" class="project-card" data-open="${p.id}" data-cats="${p.categories.join(" ")}" style="--p-accent:${p.accent}">
         <div class="card-media">
-          <img src="${p.cover}" loading="lazy" alt="${c.title} — ${c.client}" />
+          <img src="${p.cover}" alt="${c.title} — ${c.client}" />
           <div class="hover-play" aria-hidden="true">
             <span class="hover-play-circle">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -714,7 +717,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="ai-card" data-open-extra="${p.id}">
           <div class="ai-media">
-            <img src="${p.cover}" loading="lazy" alt="${c.title}" />
+            <img src="${p.cover}" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:#D9FF00"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -737,7 +740,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="extra-card" data-open-extra="${p.id}">
           <div class="extra-media">
-            <img src="${p.cover}" loading="lazy" alt="${c.title}" />
+            <img src="${p.cover}" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:${p.accent}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -760,7 +763,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="extra-card" data-open-extra="${p.id}">
           <div class="extra-media tall">
-            <img src="${p.cover}" loading="lazy" alt="${c.title}" />
+            <img src="${p.cover}" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:${p.accent}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -843,9 +846,16 @@ const modalStage = $("#modalStage");
 const videoSwitcher = $("#videoSwitcher");
 const modalClose = $("#modalClose");
 
-function loadVideoFrame(url, title) {
-  if (/\.(mp4|webm|mov)(\?.*)?$/i.test(url)) {
-    modalStage.innerHTML = `<video src="${url}" controls autoplay playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#08080A"></video>`;
+function loadVideoFrame(url, title, poster, behanceUrl) {
+  if (!url) {
+    modalStage.innerHTML = `
+      <img src="${poster}" alt="${title}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(0.45)" />
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center">
+        <a href="${behanceUrl}" target="_blank" rel="noopener" class="btn btn-primary">${I18N[currentLang]["modal.behance"]}</a>
+      </div>
+    `;
+  } else if (/\.(mp4|webm|mov)(\?.*)?$/i.test(url)) {
+    modalStage.innerHTML = `<video src="${url}" poster="${poster}" controls autoplay playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#08080A"></video>`;
   } else {
     modalStage.innerHTML = `<iframe src="${url}" title="${title}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="eager"></iframe>`;
   }
@@ -856,10 +866,11 @@ function populateModal(id, vIdx = 0) {
   if (idx === -1) return;
   const p = ALL_PROJECTS[idx];
   const c = p[currentLang];
-  currentVideoIdx = Math.min(Math.max(0, vIdx), p.videos.length - 1);
+  const hasVideos = p.videos && p.videos.length > 0;
+  currentVideoIdx = hasVideos ? Math.min(Math.max(0, vIdx), p.videos.length - 1) : 0;
 
   modalDialog.style.setProperty("--p-accent", p.accent || "#D9FF00");
-  modalStage.classList.toggle("vertical", p.aspect === "vertical");
+  modalStage.classList.toggle("vertical", p.aspect === "vertical" && hasVideos);
   $("#modalTag").textContent = c.cat;
   $("#modalTitle").textContent = c.title;
   $("#modalDesc").textContent = c.summary;
@@ -868,9 +879,13 @@ function populateModal(id, vIdx = 0) {
   $("#modalTools").textContent = c.tools;
   $("#modalBehance").href = p.behance;
 
-  loadVideoFrame(p.videos[currentVideoIdx].url, `${c.title} — ${p.videos[currentVideoIdx].label}`);
+  if (hasVideos) {
+    loadVideoFrame(p.videos[currentVideoIdx].url, `${c.title} — ${p.videos[currentVideoIdx].label}`, p.cover, p.behance);
+  } else {
+    loadVideoFrame("", c.title, p.cover, p.behance);
+  }
 
-  if (p.videos.length > 1) {
+  if (hasVideos && p.videos.length > 1) {
     videoSwitcher.hidden = false;
     videoSwitcher.innerHTML = p.videos.map((v, i) =>
       `<button type="button" class="ep-btn ${i === currentVideoIdx ? "active" : ""}" data-vidx="${i}">${v.label}</button>`
@@ -879,7 +894,7 @@ function populateModal(id, vIdx = 0) {
       b.addEventListener("click", () => {
         currentVideoIdx = Number(b.dataset.vidx);
         $$(".ep-btn", videoSwitcher).forEach(x => x.classList.toggle("active", x === b));
-        loadVideoFrame(p.videos[currentVideoIdx].url, `${c.title} — ${p.videos[currentVideoIdx].label}`);
+        loadVideoFrame(p.videos[currentVideoIdx].url, `${c.title} — ${p.videos[currentVideoIdx].label}`, p.cover, p.behance);
       });
     });
   } else {
