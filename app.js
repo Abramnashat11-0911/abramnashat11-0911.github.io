@@ -680,7 +680,7 @@ function renderProjects() {
     return `
       <button type="button" class="project-card" data-open="${p.id}" data-cats="${p.categories.join(" ")}" style="--p-accent:${p.accent}">
         <div class="card-media">
-          <img src="${p.cover}" alt="${c.title} — ${c.client}" />
+          <img src="${p.cover}" decoding="async" alt="${c.title} — ${c.client}" />
           <div class="hover-play" aria-hidden="true">
             <span class="hover-play-circle">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -717,7 +717,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="ai-card" data-open-extra="${p.id}">
           <div class="ai-media">
-            <img src="${p.cover}" alt="${c.title}" />
+            <img src="${p.cover}" loading="lazy" decoding="async" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:#D9FF00"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -740,7 +740,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="extra-card" data-open-extra="${p.id}">
           <div class="extra-media">
-            <img src="${p.cover}" alt="${c.title}" />
+            <img src="${p.cover}" loading="lazy" decoding="async" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:${p.accent}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -763,7 +763,7 @@ function renderExtraSections() {
       return `
         <button type="button" class="extra-card" data-open-extra="${p.id}">
           <div class="extra-media tall">
-            <img src="${p.cover}" alt="${c.title}" />
+            <img src="${p.cover}" loading="lazy" decoding="async" alt="${c.title}" />
             <div class="hover-play" aria-hidden="true">
               <span class="hover-play-circle" style="background:${p.accent}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -855,7 +855,7 @@ function loadVideoFrame(url, title, poster, behanceUrl) {
       </div>
     `;
   } else if (/\.(mp4|webm|mov)(\?.*)?$/i.test(url)) {
-    modalStage.innerHTML = `<video src="${url}" poster="${poster}" controls autoplay playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#08080A"></video>`;
+    modalStage.innerHTML = `<video src="${url}" poster="${poster}" controls autoplay playsinline preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#08080A"></video>`;
   } else {
     modalStage.innerHTML = `<iframe src="${url}" title="${title}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="eager"></iframe>`;
   }
@@ -976,6 +976,14 @@ $("#yr").textContent = new Date().getFullYear();
 
 const wallVideo = $("#wallVideo"), wallToggle = $("#wallToggle"), wallToggleLabel = $("#wallToggleLabel");
 if (wallVideo && wallToggle) {
+  // Defer wall video until initial Hero/covers paint so first load feels instant
+  const startWall = () => {
+    wallVideo.preload = "auto";
+    wallVideo.play().catch(() => {});
+  };
+  if (document.readyState === "complete") setTimeout(startWall, 350);
+  else window.addEventListener("load", () => setTimeout(startWall, 350), { once: true });
+
   wallToggle.addEventListener("click", () => {
     if (wallVideo.paused) {
       wallVideo.play();

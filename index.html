@@ -74,7 +74,7 @@
           </div>
 
           <div class="hero-identity">
-            <img src="assets/behance/avatar.jpg" class="hero-avatar" alt="Portrait of Abram Nashat" />
+            <img src="assets/behance/avatar.jpg" class="hero-avatar" fetchpriority="high" decoding="sync" alt="Portrait of Abram Nashat" />
             <span class="hero-role" data-i18n="hero.role">Film &amp; Commercial Video Editor</span>
           </div>
 
@@ -114,7 +114,7 @@
           <!-- Real Behance Showreel Showcase Card -->
         <div class="hero-showcase">
           <button type="button" class="hero-reel-btn" data-open-static="showreel-2026" aria-label="Play 2026 Showreel directly inside page">
-            <img src="assets/behance/showreel-cover.jpg" alt="2026 Commercial and Medical Reels Archive by Abram Nashat" />
+            <img src="assets/behance/showreel-cover.jpg" fetchpriority="high" decoding="sync" alt="2026 Commercial and Medical Reels Archive by Abram Nashat" />
             <span class="hero-play-overlay" aria-hidden="true">
               <span class="play-orb">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -137,7 +137,7 @@
           <span class="wall-meta mono" dir="ltr">1400×520 · 2026 ARCHIVE · LOOP</span>
         </div>
         <div class="reel-wall-frame">
-          <video id="wallVideo" src="assets/videos/showreel-wall.mp4" autoplay muted loop playsinline preload="auto" poster="assets/behance/showreel-cover.jpg"></video>
+          <video id="wallVideo" src="assets/videos/showreel-wall.mp4" muted loop playsinline preload="none" poster="assets/behance/showreel-cover.jpg"></video>
           <div class="reel-wall-overlay">
             <button type="button" class="wall-btn" id="wallToggle" aria-label="Pause or play showreel wall">
               <span id="wallToggleLabel">PAUSE</span>
@@ -261,7 +261,7 @@
       <div class="wrap">
         <div class="compare-wrap">
           <div class="compare-stage" id="compareStage">
-            <img src="assets/color-grade-after.jpg" alt="Final color graded cinematic frame" />
+            <img src="assets/color-grade-after.jpg" loading="lazy" decoding="async" alt="Final color graded cinematic frame" />
             <div class="compare-gfx" aria-hidden="true">
               <div class="gfx-lower">
                 <strong>Abram Nashat<span class="lime">.</span></strong>
@@ -269,7 +269,7 @@
               </div>
             </div>
             <div class="compare-before" aria-hidden="true">
-              <img src="assets/color-grade-after.jpg" alt="" />
+              <img src="assets/color-grade-after.jpg" loading="lazy" decoding="async" alt="" />
             </div>
             <span class="compare-label left" data-i18n="cmp.before">RAW / LOG</span>
             <span class="compare-label right" data-i18n="cmp.after">FINAL GRADE</span>
@@ -375,7 +375,7 @@
         <div class="exp-layout">
           <aside class="about-card">
             <div class="about-photo-wrap">
-              <img src="assets/abram-portrait-color.jpg" alt="Abram Nashat portrait" />
+              <img src="assets/abram-portrait-color.jpg" loading="lazy" decoding="async" alt="Abram Nashat portrait" />
               <span class="about-photo-fade" aria-hidden="true"></span>
               <span class="about-photo-badge">CAIRO · EST. 2022</span>
             </div>
@@ -448,7 +448,7 @@
             <span class="eyebrow" data-i18n="contact.eyebrow">Let's Create</span>
             <h2 class="display" data-i18n="contact.title">Got a story to cut?</h2>
             <div class="contact-host">
-              <img src="assets/abram-portrait-color.jpg" alt="Abram Nashat smiling" />
+              <img src="assets/abram-portrait-color.jpg" loading="lazy" decoding="async" alt="Abram Nashat smiling" />
               <div>
                 <strong>Abram Nashat</strong>
                 <span data-i18n="contact.reply">Replies within 24h</span>
